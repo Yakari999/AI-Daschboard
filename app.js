@@ -97,7 +97,7 @@ const FALLBACK_COLUMNS = [
     "resultCount": 5,
     "createdAt": "2026-08-11T21:39:53.869Z",
     "updatedAt": "2026-08-12T12:12:53.333Z",
-    "lastRun": "2026-11-28T04:08:00.000Z",
+    "lastRun": "2026-11-29T04:08:00.000Z",
     "tags": [
       "event"
     ],
@@ -133,7 +133,7 @@ const FALLBACK_COLUMNS = [
     ],
     "createdAt": "2026-08-12T21:10:00.000Z",
     "updatedAt": "2026-08-12T19:09:04.649Z",
-    "lastRun": "2026-11-28T04:08:00.000Z"
+    "lastRun": "2026-11-29T04:08:00.000Z"
   },
   {
     "id": "wing-freefly",
@@ -148,7 +148,7 @@ const FALLBACK_COLUMNS = [
     ],
     "createdAt": "2026-08-13T06:46:07.770Z",
     "updatedAt": "2026-08-13T06:46:36.738Z",
-    "lastRun": "2026-11-28T04:08:00.000Z"
+    "lastRun": "2026-11-29T04:08:00.000Z"
   },
   {
     "id": "restaurant-lausanne",
@@ -268,15 +268,15 @@ const FALLBACK_RESULTS = {
       "firstSeenAt": "2026-11-09T04:08:00.000Z"
     },
     {
-      "id": "laus-c40",
+      "id": "laus-c41",
       "type": "article",
-      "title": "Concert — Gloria de Vivaldi (Organopole)",
-      "summary": "Samedi 28 novembre à Plateforme 10 (3e Biennale Organopole, du 26 novembre au 6 décembre) : Benjamin Righetti joue sa propre transcription du Gloria de Vivaldi sur le Sismos, synthétiseur à trois claviers et pédalier, pour une expérience sonore inédite.",
-      "url": "https://www.lausanne-tourisme.ch/fr/evenement/concert-8211-gloria-de-vivaldi/",
-      "date": "2026-11-28T00:00:00.000Z",
-      "image": "https://s.wordpress.com/mshots/v1/https%3A%2F%2Fwww.lausanne-tourisme.ch%2Ffr%2Fevenement%2Fconcert-8211-gloria-de-vivaldi%2F?w=400&h=225",
-      "fetchedAt": "2026-11-26T04:08:00.000Z",
-      "firstSeenAt": "2026-11-26T04:08:00.000Z"
+      "title": "L'univers d'Armand Schulthess",
+      "summary": "Du 27 novembre 2026 au 25 avril 2027 à la Collection de l'Art Brut (avenue des Bergières 11, ouvert tous les jours sauf le lundi, 11h-18h) : pour les 50 ans du musée, l'exposition réunit les photographies d'Armand Schulthess et près de 300 pièces récupérées de son environnement, acquises en 2024 et montrées pour la première fois au public.",
+      "url": "https://www.lausanne-tourisme.ch/fr/evenement/lunivers-darmand-schulthess",
+      "date": "2026-11-27T00:00:00.000Z",
+      "image": "https://s.wordpress.com/mshots/v1/https%3A%2F%2Fwww.lausanne-tourisme.ch%2Ffr%2Fevenement%2Flunivers-darmand-schulthess?w=400&h=225",
+      "fetchedAt": "2026-11-29T04:08:00.000Z",
+      "firstSeenAt": "2026-11-29T04:08:00.000Z"
     }
   ],
   "idee-de-vacances-wingfoil-en-europe-en-automne": [
