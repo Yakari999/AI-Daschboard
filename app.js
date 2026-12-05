@@ -97,7 +97,7 @@ const FALLBACK_COLUMNS = [
     "resultCount": 5,
     "createdAt": "2026-08-11T21:39:53.869Z",
     "updatedAt": "2026-08-12T12:12:53.333Z",
-    "lastRun": "2026-12-04T04:08:00.000Z",
+    "lastRun": "2026-12-05T04:08:00.000Z",
     "tags": [
       "event"
     ],
@@ -133,7 +133,7 @@ const FALLBACK_COLUMNS = [
     ],
     "createdAt": "2026-08-12T21:10:00.000Z",
     "updatedAt": "2026-08-12T19:09:04.649Z",
-    "lastRun": "2026-12-04T04:08:00.000Z"
+    "lastRun": "2026-12-05T04:08:00.000Z"
   },
   {
     "id": "wing-freefly",
@@ -148,7 +148,7 @@ const FALLBACK_COLUMNS = [
     ],
     "createdAt": "2026-08-13T06:46:07.770Z",
     "updatedAt": "2026-08-13T06:46:36.738Z",
-    "lastRun": "2026-12-04T04:08:00.000Z"
+    "lastRun": "2026-12-05T04:08:00.000Z"
   },
   {
     "id": "restaurant-lausanne",
@@ -235,17 +235,6 @@ const FALLBACK_RESULTS = {
       "firstSeenAt": "2026-09-21T04:09:32.000Z"
     },
     {
-      "id": "laus-c34",
-      "type": "article",
-      "title": "Festival Bach de Lausanne, 28e édition « Aimez-vous Bach… »",
-      "summary": "Du 6 novembre au 4 décembre 2026, le Festival Bach de Lausanne propose dix concerts exceptionnels dans divers lieux de la ville, consacrés à l'interprétation de l'œuvre de Jean-Sébastien Bach.",
-      "url": "https://www.lausanne-tourisme.ch/fr/evenement/festival-bach-de-lausanne",
-      "date": "2026-11-06T00:00:00.000Z",
-      "image": "https://s.wordpress.com/mshots/v1/https%3A%2F%2Fwww.lausanne-tourisme.ch%2Ffr%2Fevenement%2Ffestival-bach-de-lausanne?w=400&h=225",
-      "fetchedAt": "2026-10-20T04:08:00.000Z",
-      "firstSeenAt": "2026-10-20T04:08:00.000Z"
-    },
-    {
       "id": "laus-c36",
       "type": "article",
       "title": "Lucas Erin — Prix culturel Manor Vaud 2026",
@@ -277,6 +266,17 @@ const FALLBACK_RESULTS = {
       "image": "https://s.wordpress.com/mshots/v1/https%3A%2F%2Fwww.lausanne-tourisme.ch%2Ffr%2Fevenement%2Flunivers-darmand-schulthess?w=400&h=225",
       "fetchedAt": "2026-11-29T04:08:00.000Z",
       "firstSeenAt": "2026-11-29T04:08:00.000Z"
+    },
+    {
+      "id": "laus-c42",
+      "type": "article",
+      "title": "Concert — Choolers Division",
+      "summary": "Samedi 5 décembre à 20h30 à la Collection de l'Art Brut (avenue des Bergières 11, dès 12 CHF), dans le cadre des 50 ans du musée : le duo de rap Choolers Division (Kostia Botkine et Philippe Marien), accompagné des DJs Antoine Boulangé et Jean-Camille Charles, livre un concert énergique.",
+      "url": "https://www.lausanne-tourisme.ch/fr/evenement/concert-choolers-division/",
+      "date": "2026-12-05T00:00:00.000Z",
+      "image": "https://s.wordpress.com/mshots/v1/https%3A%2F%2Fwww.lausanne-tourisme.ch%2Ffr%2Fevenement%2Fconcert-choolers-division%2F?w=400&h=225",
+      "fetchedAt": "2026-12-05T04:08:00.000Z",
+      "firstSeenAt": "2026-12-05T04:08:00.000Z"
     }
   ],
   "idee-de-vacances-wingfoil-en-europe-en-automne": [
