@@ -12,7 +12,7 @@ const FALLBACK_COLUMNS = [
     ],
     "createdAt": "2026-08-12T20:05:00.000Z",
     "updatedAt": "2026-08-12T17:55:43.650Z",
-    "lastRun": "2026-11-30T04:08:00.000Z",
+    "lastRun": "2026-12-07T04:08:00.000Z",
     "sourceType": "prompt"
   },
   {
@@ -22,7 +22,7 @@ const FALLBACK_COLUMNS = [
     "resultCount": 7,
     "createdAt": "2026-08-12T09:39:51.181Z",
     "updatedAt": "2026-08-17T11:51:20.402Z",
-    "lastRun": "2026-11-30T04:08:00.000Z",
+    "lastRun": "2026-12-07T04:08:00.000Z",
     "tags": [
       "sport"
     ],
@@ -37,7 +37,7 @@ const FALLBACK_COLUMNS = [
     "resultCount": 15,
     "createdAt": "2026-08-12T09:41:09.686Z",
     "updatedAt": "2026-08-12T13:04:39.827Z",
-    "lastRun": "2026-11-30T04:08:00.000Z",
+    "lastRun": "2026-12-07T04:08:00.000Z",
     "tags": [
       "ciné"
     ],
@@ -55,7 +55,7 @@ const FALLBACK_COLUMNS = [
     ],
     "createdAt": "2026-08-12T13:03:08.181Z",
     "updatedAt": "2026-08-12T13:04:54.123Z",
-    "lastRun": "2026-11-30T04:08:00.000Z",
+    "lastRun": "2026-12-07T04:08:00.000Z",
     "frequency": "weekly",
     "layout": "tiles",
     "sourceType": "prompt"
@@ -67,7 +67,7 @@ const FALLBACK_COLUMNS = [
     "resultCount": 15,
     "createdAt": "2026-08-12T09:19:55.490Z",
     "updatedAt": "2026-08-12T13:04:29.156Z",
-    "lastRun": "2026-11-30T04:08:00.000Z",
+    "lastRun": "2026-12-07T04:08:00.000Z",
     "tags": [
       "ciné"
     ],
@@ -85,7 +85,7 @@ const FALLBACK_COLUMNS = [
     ],
     "createdAt": "2026-08-12T13:06:43.136Z",
     "updatedAt": "2026-08-12T13:56:42.401Z",
-    "lastRun": "2026-11-30T04:08:00.000Z",
+    "lastRun": "2026-12-07T04:08:00.000Z",
     "frequency": "weekly",
     "layout": "tiles",
     "sourceType": "prompt"
@@ -97,7 +97,7 @@ const FALLBACK_COLUMNS = [
     "resultCount": 5,
     "createdAt": "2026-08-11T21:39:53.869Z",
     "updatedAt": "2026-08-12T12:12:53.333Z",
-    "lastRun": "2026-12-06T04:08:00.000Z",
+    "lastRun": "2026-12-07T04:08:00.000Z",
     "tags": [
       "event"
     ],
@@ -112,7 +112,7 @@ const FALLBACK_COLUMNS = [
     "resultCount": 10,
     "createdAt": "2026-08-11T22:50:30.590Z",
     "updatedAt": "2026-08-13T06:47:01.307Z",
-    "lastRun": "2026-11-30T04:08:00.000Z",
+    "lastRun": "2026-12-07T04:08:00.000Z",
     "frequency": "weekly",
     "tags": [
       "wing"
@@ -133,7 +133,7 @@ const FALLBACK_COLUMNS = [
     ],
     "createdAt": "2026-08-12T21:10:00.000Z",
     "updatedAt": "2026-08-12T19:09:04.649Z",
-    "lastRun": "2026-12-06T04:08:00.000Z"
+    "lastRun": "2026-12-07T04:08:00.000Z"
   },
   {
     "id": "wing-freefly",
@@ -148,7 +148,7 @@ const FALLBACK_COLUMNS = [
     ],
     "createdAt": "2026-08-13T06:46:07.770Z",
     "updatedAt": "2026-08-13T06:46:36.738Z",
-    "lastRun": "2026-12-06T04:08:00.000Z"
+    "lastRun": "2026-12-07T04:08:00.000Z"
   },
   {
     "id": "restaurant-lausanne",
@@ -163,7 +163,7 @@ const FALLBACK_COLUMNS = [
     ],
     "createdAt": "2026-08-13T06:49:14.630Z",
     "updatedAt": "2026-08-13T07:10:52.931Z",
-    "lastRun": "2026-11-30T04:08:00.000Z"
+    "lastRun": "2026-12-07T04:08:00.000Z"
   }
 ];
 
@@ -266,6 +266,17 @@ const FALLBACK_RESULTS = {
       "image": "https://s.wordpress.com/mshots/v1/https%3A%2F%2Fwww.lausanne-tourisme.ch%2Ffr%2Fevenement%2Flunivers-darmand-schulthess?w=400&h=225",
       "fetchedAt": "2026-11-29T04:08:00.000Z",
       "firstSeenAt": "2026-11-29T04:08:00.000Z"
+    },
+    {
+      "id": "laus-c43",
+      "type": "article",
+      "title": "Concert du Quatuor Sine Nomine",
+      "summary": "Jeudi 17 décembre à 19h à la Collection de l'Art Brut (avenue des Bergières 11, dès 12 CHF) : le Quatuor Sine Nomine se produit dans le cadre des 50 ans du musée.",
+      "url": "https://www.lausanne-tourisme.ch/fr/evenement/concert-du-quatuor-sine-nomine-a-la-collection-de-lart-brut/",
+      "date": "2026-12-17T00:00:00.000Z",
+      "image": "https://s.wordpress.com/mshots/v1/https%3A%2F%2Fwww.lausanne-tourisme.ch%2Ffr%2Fevenement%2Fconcert-du-quatuor-sine-nomine-a-la-collection-de-lart-brut%2F?w=400&h=225",
+      "fetchedAt": "2026-12-07T04:08:00.000Z",
+      "firstSeenAt": "2026-12-07T04:08:00.000Z"
     }
   ],
   "idee-de-vacances-wingfoil-en-europe-en-automne": [
