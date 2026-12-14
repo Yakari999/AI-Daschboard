@@ -12,7 +12,7 @@ const FALLBACK_COLUMNS = [
     ],
     "createdAt": "2026-08-12T20:05:00.000Z",
     "updatedAt": "2026-08-12T17:55:43.650Z",
-    "lastRun": "2026-12-07T04:08:00.000Z",
+    "lastRun": "2026-12-14T04:05:27.000Z",
     "sourceType": "prompt"
   },
   {
@@ -22,7 +22,7 @@ const FALLBACK_COLUMNS = [
     "resultCount": 7,
     "createdAt": "2026-08-12T09:39:51.181Z",
     "updatedAt": "2026-08-17T11:51:20.402Z",
-    "lastRun": "2026-12-07T04:08:00.000Z",
+    "lastRun": "2026-12-14T04:05:27.000Z",
     "tags": [
       "sport"
     ],
@@ -37,7 +37,7 @@ const FALLBACK_COLUMNS = [
     "resultCount": 15,
     "createdAt": "2026-08-12T09:41:09.686Z",
     "updatedAt": "2026-08-12T13:04:39.827Z",
-    "lastRun": "2026-12-07T04:08:00.000Z",
+    "lastRun": "2026-12-14T04:05:27.000Z",
     "tags": [
       "ciné"
     ],
@@ -55,7 +55,7 @@ const FALLBACK_COLUMNS = [
     ],
     "createdAt": "2026-08-12T13:03:08.181Z",
     "updatedAt": "2026-08-12T13:04:54.123Z",
-    "lastRun": "2026-12-07T04:08:00.000Z",
+    "lastRun": "2026-12-14T04:05:27.000Z",
     "frequency": "weekly",
     "layout": "tiles",
     "sourceType": "prompt"
@@ -67,7 +67,7 @@ const FALLBACK_COLUMNS = [
     "resultCount": 15,
     "createdAt": "2026-08-12T09:19:55.490Z",
     "updatedAt": "2026-08-12T13:04:29.156Z",
-    "lastRun": "2026-12-07T04:08:00.000Z",
+    "lastRun": "2026-12-14T04:05:27.000Z",
     "tags": [
       "ciné"
     ],
@@ -85,7 +85,7 @@ const FALLBACK_COLUMNS = [
     ],
     "createdAt": "2026-08-12T13:06:43.136Z",
     "updatedAt": "2026-08-12T13:56:42.401Z",
-    "lastRun": "2026-12-07T04:08:00.000Z",
+    "lastRun": "2026-12-14T04:05:27.000Z",
     "frequency": "weekly",
     "layout": "tiles",
     "sourceType": "prompt"
@@ -97,7 +97,7 @@ const FALLBACK_COLUMNS = [
     "resultCount": 5,
     "createdAt": "2026-08-11T21:39:53.869Z",
     "updatedAt": "2026-08-12T12:12:53.333Z",
-    "lastRun": "2026-12-13T04:05:17.000Z",
+    "lastRun": "2026-12-14T04:05:27.000Z",
     "tags": [
       "event"
     ],
@@ -112,7 +112,7 @@ const FALLBACK_COLUMNS = [
     "resultCount": 10,
     "createdAt": "2026-08-11T22:50:30.590Z",
     "updatedAt": "2026-08-13T06:47:01.307Z",
-    "lastRun": "2026-12-07T04:08:00.000Z",
+    "lastRun": "2026-12-14T04:05:27.000Z",
     "frequency": "weekly",
     "tags": [
       "wing"
@@ -133,7 +133,7 @@ const FALLBACK_COLUMNS = [
     ],
     "createdAt": "2026-08-12T21:10:00.000Z",
     "updatedAt": "2026-08-12T19:09:04.649Z",
-    "lastRun": "2026-12-13T04:05:17.000Z"
+    "lastRun": "2026-12-14T04:05:27.000Z"
   },
   {
     "id": "wing-freefly",
@@ -148,7 +148,7 @@ const FALLBACK_COLUMNS = [
     ],
     "createdAt": "2026-08-13T06:46:07.770Z",
     "updatedAt": "2026-08-13T06:46:36.738Z",
-    "lastRun": "2026-12-13T04:05:17.000Z"
+    "lastRun": "2026-12-14T04:05:27.000Z"
   },
   {
     "id": "restaurant-lausanne",
@@ -163,7 +163,7 @@ const FALLBACK_COLUMNS = [
     ],
     "createdAt": "2026-08-13T06:49:14.630Z",
     "updatedAt": "2026-08-13T07:10:52.931Z",
-    "lastRun": "2026-12-07T04:08:00.000Z"
+    "lastRun": "2026-12-14T04:05:27.000Z"
   }
 ];
 
@@ -364,6 +364,28 @@ const FALLBACK_RESULTS = {
       "date": null,
       "fetchedAt": "2026-10-12T04:09:00.000Z",
       "firstSeenAt": "2026-10-12T04:09:00.000Z"
+    },
+    {
+      "id": "wing-c9",
+      "type": "article",
+      "title": "Wing foil : les meilleurs et plus beaux spots du monde pour progresser vraiment",
+      "summary": null,
+      "url": "https://figaronautisme.meteoconsult.fr/actus-nautisme-loisirs/2025-12-10/83882-wing-foil-les-meilleurs-et-plus-beaux-spots-du-monde-pour-progresser-vraiment",
+      "image": "https://s.wordpress.com/mshots/v1/https%3A%2F%2Ffigaronautisme.meteoconsult.fr%2Factus-nautisme-loisirs%2F2025-12-10%2F83882-wing-foil-les-meilleurs-et-plus-beaux-spots-du-monde-pour-progresser-vraiment?w=400&h=225",
+      "date": null,
+      "fetchedAt": "2026-12-14T04:05:27.000Z",
+      "firstSeenAt": "2026-12-14T04:05:27.000Z"
+    },
+    {
+      "id": "wing-c10",
+      "type": "article",
+      "title": "Top 6 des destinations pour pratiquer le wing foil",
+      "summary": null,
+      "url": "https://figaronautisme.meteoconsult.fr/actus-nautisme-loisirs/2025-09-25/81671-top-6-des-destinations-pour-pratiquer-le-wing-foil",
+      "image": "https://s.wordpress.com/mshots/v1/https%3A%2F%2Ffigaronautisme.meteoconsult.fr%2Factus-nautisme-loisirs%2F2025-09-25%2F81671-top-6-des-destinations-pour-pratiquer-le-wing-foil?w=400&h=225",
+      "date": null,
+      "fetchedAt": "2026-12-14T04:05:27.000Z",
+      "firstSeenAt": "2026-12-14T04:05:27.000Z"
     }
   ],
   "series-netflix": [
@@ -545,6 +567,17 @@ const FALLBACK_RESULTS = {
       "image": "https://s.wordpress.com/mshots/v1/https%3A%2F%2Ffigaronautisme.meteoconsult.fr%2Factus-nautisme-courses%2F2026-06-02%2F84568-calendrier-des-grandes-courses-a-la-voile-en-2026?w=400&h=225",
       "date": "2026-11-01T00:00:00.000Z",
       "fetchedAt": "2026-08-31T04:05:23.000Z"
+    },
+    {
+      "id": "voile-4",
+      "type": "article",
+      "title": "Course des Caps 2027 (IMOCA, Boulogne-sur-Mer)",
+      "summary": "Deuxième édition de la Course des Caps, du 29 juin au 11 juillet 2027, départ le 4 juillet depuis Boulogne-sur-Mer pour un tour des îles Britanniques en double (environ 2000 milles).",
+      "url": "https://figaronautisme.meteoconsult.fr/actus-nautisme-courses/2026-12-02/94826-course-des-caps-2027-un-nouveau-defi-attend-les-imoca-autour-des-iles-britanniques",
+      "image": null,
+      "date": "2027-06-29T00:00:00.000Z",
+      "fetchedAt": "2026-12-14T04:05:27.000Z",
+      "firstSeenAt": "2026-12-14T04:05:27.000Z"
     }
   ],
   "films-sorties": [
@@ -1113,6 +1146,17 @@ const FALLBACK_RESULTS = {
       "image": null,
       "fetchedAt": "2026-09-07T04:07:43.000Z",
       "firstSeenAt": "2026-09-07T04:07:43.000Z"
+    },
+    {
+      "id": "avinox-brand-17",
+      "type": "link",
+      "title": "Paprika 53",
+      "summary": null,
+      "url": "https://paprika53.com/",
+      "image": null,
+      "date": null,
+      "fetchedAt": "2026-12-14T04:05:27.000Z",
+      "firstSeenAt": "2026-12-14T04:05:27.000Z"
     }
   ],
   "presse-citron": [

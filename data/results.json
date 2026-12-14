@@ -195,6 +195,28 @@
       "date": null,
       "fetchedAt": "2026-10-12T04:09:00.000Z",
       "firstSeenAt": "2026-10-12T04:09:00.000Z"
+    },
+    {
+      "id": "wing-c9",
+      "type": "article",
+      "title": "Wing foil : les meilleurs et plus beaux spots du monde pour progresser vraiment",
+      "summary": null,
+      "url": "https://figaronautisme.meteoconsult.fr/actus-nautisme-loisirs/2025-12-10/83882-wing-foil-les-meilleurs-et-plus-beaux-spots-du-monde-pour-progresser-vraiment",
+      "image": "https://s.wordpress.com/mshots/v1/https%3A%2F%2Ffigaronautisme.meteoconsult.fr%2Factus-nautisme-loisirs%2F2025-12-10%2F83882-wing-foil-les-meilleurs-et-plus-beaux-spots-du-monde-pour-progresser-vraiment?w=400&h=225",
+      "date": null,
+      "fetchedAt": "2026-12-14T04:05:27.000Z",
+      "firstSeenAt": "2026-12-14T04:05:27.000Z"
+    },
+    {
+      "id": "wing-c10",
+      "type": "article",
+      "title": "Top 6 des destinations pour pratiquer le wing foil",
+      "summary": null,
+      "url": "https://figaronautisme.meteoconsult.fr/actus-nautisme-loisirs/2025-09-25/81671-top-6-des-destinations-pour-pratiquer-le-wing-foil",
+      "image": "https://s.wordpress.com/mshots/v1/https%3A%2F%2Ffigaronautisme.meteoconsult.fr%2Factus-nautisme-loisirs%2F2025-09-25%2F81671-top-6-des-destinations-pour-pratiquer-le-wing-foil?w=400&h=225",
+      "date": null,
+      "fetchedAt": "2026-12-14T04:05:27.000Z",
+      "firstSeenAt": "2026-12-14T04:05:27.000Z"
     }
   ],
   "series-netflix": [
@@ -376,6 +398,17 @@
       "image": "https://s.wordpress.com/mshots/v1/https%3A%2F%2Ffigaronautisme.meteoconsult.fr%2Factus-nautisme-courses%2F2026-06-02%2F84568-calendrier-des-grandes-courses-a-la-voile-en-2026?w=400&h=225",
       "date": "2026-11-01T00:00:00.000Z",
       "fetchedAt": "2026-08-31T04:05:23.000Z"
+    },
+    {
+      "id": "voile-4",
+      "type": "article",
+      "title": "Course des Caps 2027 (IMOCA, Boulogne-sur-Mer)",
+      "summary": "Deuxième édition de la Course des Caps, du 29 juin au 11 juillet 2027, départ le 4 juillet depuis Boulogne-sur-Mer pour un tour des îles Britanniques en double (environ 2000 milles).",
+      "url": "https://figaronautisme.meteoconsult.fr/actus-nautisme-courses/2026-12-02/94826-course-des-caps-2027-un-nouveau-defi-attend-les-imoca-autour-des-iles-britanniques",
+      "image": null,
+      "date": "2027-06-29T00:00:00.000Z",
+      "fetchedAt": "2026-12-14T04:05:27.000Z",
+      "firstSeenAt": "2026-12-14T04:05:27.000Z"
     }
   ],
   "films-sorties": [
@@ -944,6 +977,17 @@
       "image": null,
       "fetchedAt": "2026-09-07T04:07:43.000Z",
       "firstSeenAt": "2026-09-07T04:07:43.000Z"
+    },
+    {
+      "id": "avinox-brand-17",
+      "type": "link",
+      "title": "Paprika 53",
+      "summary": null,
+      "url": "https://paprika53.com/",
+      "image": null,
+      "date": null,
+      "fetchedAt": "2026-12-14T04:05:27.000Z",
+      "firstSeenAt": "2026-12-14T04:05:27.000Z"
     }
   ],
   "presse-citron": [
