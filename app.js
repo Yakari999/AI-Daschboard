@@ -97,7 +97,7 @@ const FALLBACK_COLUMNS = [
     "resultCount": 5,
     "createdAt": "2026-08-11T21:39:53.869Z",
     "updatedAt": "2026-08-12T12:12:53.333Z",
-    "lastRun": "2026-12-17T04:00:24.000Z",
+    "lastRun": "2026-12-18T04:00:23.000Z",
     "tags": [
       "event"
     ],
@@ -133,7 +133,7 @@ const FALLBACK_COLUMNS = [
     ],
     "createdAt": "2026-08-12T21:10:00.000Z",
     "updatedAt": "2026-08-12T19:09:04.649Z",
-    "lastRun": "2026-12-17T04:00:24.000Z"
+    "lastRun": "2026-12-18T04:00:23.000Z"
   },
   {
     "id": "wing-freefly",
@@ -148,7 +148,7 @@ const FALLBACK_COLUMNS = [
     ],
     "createdAt": "2026-08-13T06:46:07.770Z",
     "updatedAt": "2026-08-13T06:46:36.738Z",
-    "lastRun": "2026-12-17T04:00:24.000Z"
+    "lastRun": "2026-12-18T04:00:23.000Z"
   },
   {
     "id": "restaurant-lausanne",
@@ -268,15 +268,15 @@ const FALLBACK_RESULTS = {
       "firstSeenAt": "2026-11-29T04:08:00.000Z"
     },
     {
-      "id": "laus-c43",
+      "id": "laus-c44",
       "type": "article",
-      "title": "Concert du Quatuor Sine Nomine",
-      "summary": "Jeudi 17 décembre à 19h à la Collection de l'Art Brut (avenue des Bergières 11, dès 12 CHF) : le Quatuor Sine Nomine se produit dans le cadre des 50 ans du musée.",
-      "url": "https://www.lausanne-tourisme.ch/fr/evenement/concert-du-quatuor-sine-nomine-a-la-collection-de-lart-brut/",
-      "date": "2026-12-17T00:00:00.000Z",
-      "image": "https://s.wordpress.com/mshots/v1/https%3A%2F%2Fwww.lausanne-tourisme.ch%2Ffr%2Fevenement%2Fconcert-du-quatuor-sine-nomine-a-la-collection-de-lart-brut%2F?w=400&h=225",
-      "fetchedAt": "2026-12-07T04:08:00.000Z",
-      "firstSeenAt": "2026-12-07T04:08:00.000Z"
+      "title": "Les derniers jours de Pompéi - L'expérience immersive",
+      "summary": "Exposition immersive présentée en première suisse à Beaulieu Lausanne (Halle 35), du 30 septembre 2026 au 24 janvier 2027 : métavers interactif de la Villa des Mystères et objets antiques originaux et répliques de Pompéi.",
+      "url": "https://www.lausanne-tourisme.ch/fr/evenement/les-derniers-jours-de-pompei-lexperience-immersive",
+      "image": "https://s.wordpress.com/mshots/v1/https%3A%2F%2Fwww.lausanne-tourisme.ch%2Ffr%2Fevenement%2Fles-derniers-jours-de-pompei-lexperience-immersive?w=400&h=225",
+      "date": "2026-09-30T00:00:00.000Z",
+      "fetchedAt": "2026-12-18T04:00:23.000Z",
+      "firstSeenAt": "2026-12-18T04:00:23.000Z"
     }
   ],
   "idee-de-vacances-wingfoil-en-europe-en-automne": [
