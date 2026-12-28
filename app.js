@@ -12,7 +12,7 @@ const FALLBACK_COLUMNS = [
     ],
     "createdAt": "2026-08-12T20:05:00.000Z",
     "updatedAt": "2026-08-12T17:55:43.650Z",
-    "lastRun": "2026-12-21T04:00:30.000Z",
+    "lastRun": "2026-12-28T04:00:27.000Z",
     "sourceType": "prompt"
   },
   {
@@ -22,7 +22,7 @@ const FALLBACK_COLUMNS = [
     "resultCount": 7,
     "createdAt": "2026-08-12T09:39:51.181Z",
     "updatedAt": "2026-08-17T11:51:20.402Z",
-    "lastRun": "2026-12-21T04:00:30.000Z",
+    "lastRun": "2026-12-28T04:00:27.000Z",
     "tags": [
       "sport"
     ],
@@ -37,7 +37,7 @@ const FALLBACK_COLUMNS = [
     "resultCount": 15,
     "createdAt": "2026-08-12T09:41:09.686Z",
     "updatedAt": "2026-08-12T13:04:39.827Z",
-    "lastRun": "2026-12-21T04:00:30.000Z",
+    "lastRun": "2026-12-28T04:00:27.000Z",
     "tags": [
       "ciné"
     ],
@@ -55,7 +55,7 @@ const FALLBACK_COLUMNS = [
     ],
     "createdAt": "2026-08-12T13:03:08.181Z",
     "updatedAt": "2026-08-12T13:04:54.123Z",
-    "lastRun": "2026-12-21T04:00:30.000Z",
+    "lastRun": "2026-12-28T04:00:27.000Z",
     "frequency": "weekly",
     "layout": "tiles",
     "sourceType": "prompt"
@@ -67,7 +67,7 @@ const FALLBACK_COLUMNS = [
     "resultCount": 15,
     "createdAt": "2026-08-12T09:19:55.490Z",
     "updatedAt": "2026-08-12T13:04:29.156Z",
-    "lastRun": "2026-12-21T04:00:30.000Z",
+    "lastRun": "2026-12-28T04:00:27.000Z",
     "tags": [
       "ciné"
     ],
@@ -85,7 +85,7 @@ const FALLBACK_COLUMNS = [
     ],
     "createdAt": "2026-08-12T13:06:43.136Z",
     "updatedAt": "2026-08-12T13:56:42.401Z",
-    "lastRun": "2026-12-21T04:00:30.000Z",
+    "lastRun": "2026-12-28T04:00:27.000Z",
     "frequency": "weekly",
     "layout": "tiles",
     "sourceType": "prompt"
@@ -97,7 +97,7 @@ const FALLBACK_COLUMNS = [
     "resultCount": 5,
     "createdAt": "2026-08-11T21:39:53.869Z",
     "updatedAt": "2026-08-12T12:12:53.333Z",
-    "lastRun": "2026-12-27T04:00:25.000Z",
+    "lastRun": "2026-12-28T04:00:27.000Z",
     "tags": [
       "event"
     ],
@@ -112,7 +112,7 @@ const FALLBACK_COLUMNS = [
     "resultCount": 10,
     "createdAt": "2026-08-11T22:50:30.590Z",
     "updatedAt": "2026-08-13T06:47:01.307Z",
-    "lastRun": "2026-12-21T04:00:30.000Z",
+    "lastRun": "2026-12-28T04:00:27.000Z",
     "frequency": "weekly",
     "tags": [
       "wing"
@@ -133,7 +133,7 @@ const FALLBACK_COLUMNS = [
     ],
     "createdAt": "2026-08-12T21:10:00.000Z",
     "updatedAt": "2026-08-12T19:09:04.649Z",
-    "lastRun": "2026-12-27T04:00:25.000Z"
+    "lastRun": "2026-12-28T04:00:27.000Z"
   },
   {
     "id": "wing-freefly",
@@ -148,7 +148,7 @@ const FALLBACK_COLUMNS = [
     ],
     "createdAt": "2026-08-13T06:46:07.770Z",
     "updatedAt": "2026-08-13T06:46:36.738Z",
-    "lastRun": "2026-12-27T04:00:25.000Z"
+    "lastRun": "2026-12-28T04:00:27.000Z"
   },
   {
     "id": "restaurant-lausanne",
@@ -163,7 +163,7 @@ const FALLBACK_COLUMNS = [
     ],
     "createdAt": "2026-08-13T06:49:14.630Z",
     "updatedAt": "2026-08-13T07:10:52.931Z",
-    "lastRun": "2026-12-21T04:00:30.000Z"
+    "lastRun": "2026-12-28T04:00:27.000Z"
   }
 ];
 
@@ -589,6 +589,17 @@ const FALLBACK_RESULTS = {
       "date": "2028-11-12T00:00:00.000Z",
       "fetchedAt": "2026-12-21T04:00:30.000Z",
       "firstSeenAt": "2026-12-21T04:00:30.000Z"
+    },
+    {
+      "id": "voile-6",
+      "type": "article",
+      "title": "Transat Café L'OR 2027 (IMOCA, Le Havre → Martinique)",
+      "summary": "18e édition : départ du Havre le 31 octobre 2027 (ULTIM, IMOCA, Ocean Fifty, Class40), arrivée à Fort-de-France en Martinique qui devient le port d'attache officiel de la course tous les quatre ans.",
+      "url": "https://figaronautisme.meteoconsult.fr/actus-courses/2026-11-26/94644-transat-cafe-l-or-2027-un-depart-le-31-octobre-du-havre-et-un-avenir-ancre-en-martinique",
+      "image": null,
+      "date": "2027-10-31T00:00:00.000Z",
+      "fetchedAt": "2026-12-28T04:00:27.000Z",
+      "firstSeenAt": "2026-12-28T04:00:27.000Z"
     }
   ],
   "films-sorties": [
@@ -1179,6 +1190,17 @@ const FALLBACK_RESULTS = {
       "date": null,
       "fetchedAt": "2026-12-14T04:05:27.000Z",
       "firstSeenAt": "2026-12-14T04:05:27.000Z"
+    },
+    {
+      "id": "avinox-brand-18",
+      "type": "link",
+      "title": "Thömus",
+      "summary": null,
+      "url": "https://en.thoemus.ch/",
+      "image": null,
+      "date": null,
+      "fetchedAt": "2026-12-28T04:00:27.000Z",
+      "firstSeenAt": "2026-12-28T04:00:27.000Z"
     }
   ],
   "presse-citron": [
